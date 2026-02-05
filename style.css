@@ -1,0 +1,138 @@
+body {
+    background-color: #14120b;
+    color: #edecec;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 8px 50px;
+}
+
+button {
+    background-color: unset;
+    color: #edecec;
+    border: unset;
+    border-radius: 25px;
+}
+
+#sign-in {
+    border: 1px solid #3d3b35;
+    width: 65px;
+    height: 25px;
+}
+
+#download-button {
+    background-color: #edecec;
+    color: #14120b;
+    width: 80px;
+    height: 25px;
+}
+
+#navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 5px;
+  position: sticky;
+}
+
+#hero-section1 {
+    margin-top: 100px;
+    width: 550px;
+}
+
+#hero-section1 button {
+    background-color: #edecec;
+    color: #14120b;
+    border-radius: 25px;
+    height: 35px;
+    width: 170px;
+}
+
+#hero-product-showcase img {
+    margin-top: 50px;
+    width: 1300px;
+    display: flex;
+    justify-content: center;
+}
+
+#trusted-by {
+    margin-top: 75px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    
+}
+
+#teams-name {
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+
+#teams {
+    width: 150px;
+    height: 100px;
+    background-color: #1b1913;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+#agent-showcase {
+    background-color: #1b1913;
+    margin-top: 75px;
+    height:750px;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+#agent-showcase #section-left {
+    padding-left: 15px;
+    text-align: start;
+    width: 800px;
+    font-size: 25px;
+}
+
+#agent-showcase #section-left a {
+    color: #f54e00;
+}
+
+#agent-showcase #section-right {
+    padding: 15px;
+    text-align: center;
+}
+
+#agent-showcase #section-right img {
+    background-color: #49433b;
+    width: 850px;
+}
+
+
+
+#autocomplete {
+    background-color: #1b1913;
+    margin-top: 75px;
+    height:750px;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+#autocomplete #section-right {
+    padding-left: 15px;
+    text-align: start;
+    width: 800px;
+    font-size: 25px;
+}
+
+#autocomplete #section-right a {
+    color: #f54e00;
+}
+
+#autocomplete #section-left {
+    padding: 15px;
+    text-align: center;
+}
+
+#autocomplete #section-left img {
+    background-color: #49433b;
+    width: 850px;
+}
