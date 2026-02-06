@@ -136,3 +136,30 @@ button {
     background-color: #49433b;
     width: 850px;
 }
+
+#cards-section h1{
+    margin: 75px auto 0;
+    text-align: center;
+    width: 480px;
+}
+
+#f-cards {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+}
+
+#f-cards a,img {
+    color: #f54e00;
+    text-decoration: none;
+    width: 400px;
+}
+
+#f-cards p {
+    color: #575653;
+}
+
+#fsection-left, #fsection-right, #fsection-middle {
+    padding-left: 10px;
+    background-color: #1b1913;
+}
